@@ -1,0 +1,101 @@
+/* ============= CSS COMMON START ===============*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: 0;
+}
+
+ul,ol{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+}
+.container{
+    width: 700px;
+    margin: auto;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+/* =================== CSS COMMON START ======================*/
+
+
+
+#light .container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: antiquewhite;
+    height: 100vh;
+}
+#light .container button{
+    padding: 10px 30px;
+    display: inline-block;
+    margin: 0 20px;
+    cursor: pointer;
+    border: none;
+    letter-spacing: 3px;
+}
+#light .container button:hover{
+    background: green;
+    color: #fff;
+}
+#light .container button:last-child:hover{
+    background: red;
+
+}
+#toaster{
+    height: 100vh;
+    background-color: #4949491b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#toaster button{
+    color: #fff;
+    padding: 15px;
+    display: inline-block;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: rgb(112, 102, 224);
+}
+#toaster{
+    position: relative;
+}
+#toaster .layout{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    position: absolute;
+    left: 0;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    visibility: hidden;
+    opacity: 0;
+}
+#toaster .layout.active{
+    visibility: visible;
+    opacity: 1;
+}
+#toaster .layout .card{
+    background-color: #fff;
+    width: 30%;
+    padding: 30px;
+    border-radius: 5px;
+    text-align: center;
+}
+#toaster .layout .card h2{
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+#toaster .layout .card p{
+    font-size: 20px;
+    margin: 10px 0;
+}
